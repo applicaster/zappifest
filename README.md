@@ -8,7 +8,7 @@
       ........::..:::::..::..:::::::::..:::::::::....::..::::::::........:::......::::::..:::::
 
 
-*Deprecated - use https://github.com/applicaster/zappifest-nano*
+**Deprecated - use https://github.com/applicaster/zappifest-nano**
 
 Cli app to generate and publish Zapp plugin manifest.
 
