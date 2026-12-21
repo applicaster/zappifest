@@ -37,7 +37,7 @@ module Multipart
   class MultipartPost
     BOUNDARY = "tarsiers-rule0000"
     HEADER = {
-      "Content-type" => "multipart/form-data, boundary=" + BOUNDARY + " ",
+      "Content-type" => "multipart/form-data; boundary=#{BOUNDARY}",
       "User-Agent" => "Zappifest/#{VERSION}",
     }
 
